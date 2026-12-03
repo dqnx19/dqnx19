@@ -22,10 +22,5 @@
 <br>
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=dqnx19&show_icons=true" width="49%">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dqnx19&layout=compact" width="49%">
-</div>
-
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=dqnx19" width="100%">
 </div>
