@@ -18,9 +18,3 @@
 <div align="center">
     <img src="https://skillicons.dev/icons?i=html,css,js,python,powershell,bash" alt="Technologies">
 </div>
-
-<br>
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dqnx19&layout=compact" width="49%">
-</div>
