@@ -3,17 +3,19 @@
     <h1>dqnx19</h1>
 </div>
 
+<br>
+
 - Student from the Czech Republic
 - Developing my own applications and libraries, mostly in JavaScript
 - Minecraft player
+
+<br>
 
 <a href="https://github.com/dqnx19" style="display: inline-flex; align-items: center; gap: 5px;">
     <img src="icons/contact/github.png" width="16" height="16">
     <span>GitHub</span>
 </a>
-
 <br>
-
 <a href="mailto:dqnx-dev@outlook.com" style="display: inline-flex; align-items: center; gap: 5px;">
     <img src="icons/contact/email.png" width="16" height="16">
     <span>Email</span>
