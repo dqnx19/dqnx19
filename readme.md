@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="icons/favicon.png" alt="" width="256" height="256">
+    <img src="favicon.png" alt="" width="256" height="256">
     <h1>dqnx19</h1>
 </div>
 
